@@ -1,0 +1,10 @@
+,candidate_feature,becomes_known,hours_after_visit,available,decision
+0,age,registration,0,True,Keep
+1,bmi,intake,0,True,Keep
+2,sbp_today,intake,0,True,Keep
+3,prior_sbp,previous visit,-672,True,Keep
+4,n_bp_meds,medication list,0,True,Keep
+5,med_change_today,end of visit,0,True,Keep
+6,a1c_result,lab report the next day,24,False,Exclude (leakage)
+7,callback_sbp,nurse phone call 3 days later,72,False,Exclude (leakage)
+8,refill_gap_days,pharmacy claims 30 days later,720,False,Exclude (leakage)
